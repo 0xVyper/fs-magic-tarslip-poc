@@ -1,0 +1,1 @@
+{ "name": "fs-magic-tarslip-poc", "version": "1.0.0", "private": true, "dependencies": { "fs-magic": "2.1.3" } }
